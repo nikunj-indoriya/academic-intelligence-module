@@ -1,0 +1,74 @@
+# ---------------------------
+# Python cache and build files
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+# ---------------------------
+# Virtual environments
+# ---------------------------
+acadgpt/
+venv/
+.envrc
+.env.bak
+
+# ---------------------------
+# OS / editor files
+# ---------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------
+# Secret environment files
+# ---------------------------
+.env
+*.env.local
+
+# ---------------------------
+# Local cache and derived data
+# ---------------------------
+.pub_cache/
+chroma_index/
+logs/
+*.log
+
+# ---------------------------
+# Embeddings and fingerprints
+# ---------------------------
+prof_embeddings/
+student_embeddings/
+*_fingerprint.npy
+*.pkl
+
+# ---------------------------
+# Intermediate / output results
+# ---------------------------
+results/
+api_test.py  # local testing file, not needed for GitHub
+
+# ---------------------------
+# Data directories
+# ---------------------------
+# Keep structure but ignore real data — allow sample JSONs
+data/professors/*.json
+data/students/*.json
+!data/professors/sample_professor.json
+!data/students/sample_student.json
+
+# ---------------------------
+# Miscellaneous
+# ---------------------------
+# Temporary experiment files
+*.tmp
+*.bak
+*.old

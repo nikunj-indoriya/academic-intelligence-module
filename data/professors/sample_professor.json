@@ -1,0 +1,32 @@
+{
+  "author": {
+    "authorId": "000000",
+    "name": "Sample Professor",
+    "affiliations": ["Example University"],
+    "source": "semantic_scholar",
+    "paper_count": 3
+  },
+  "papers": [
+    {
+      "title": "Deep Learning for Medical Imaging: A Review",
+      "abstract": "This paper surveys deep learning techniques for medical image classification, segmentation, and diagnosis.",
+      "year": 2021,
+      "url": "https://example.com/paper1",
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Explainable AI in Healthcare: Methods and Challenges",
+      "abstract": "The work focuses on explainable artificial intelligence models to improve transparency in healthcare decision systems.",
+      "year": 2022,
+      "url": "https://example.com/paper2",
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Federated Learning for Privacy-Preserving Medical Data Analysis",
+      "abstract": "This study proposes a federated learning framework for distributed medical data analysis while maintaining data privacy.",
+      "year": 2023,
+      "url": "https://example.com/paper3",
+      "source": "semantic_scholar"
+    }
+  ]
+}

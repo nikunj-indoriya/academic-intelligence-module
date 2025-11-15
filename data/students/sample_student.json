@@ -1,0 +1,22 @@
+{
+  "name": "Sample Student",
+  "degree": "B.Tech in Computer Science",
+  "university": "Example Institute of Technology",
+  "interests": [
+    "Machine Learning",
+    "Computer Vision",
+    "Natural Language Processing"
+  ],
+  "coursework": [
+    "Machine Learning",
+    "Data Structures and Algorithms",
+    "Probability and Statistics",
+    "Artificial Intelligence"
+  ],
+  "experience": [
+    "Built a CNN-based image classifier as part of a course project.",
+    "Developed a chatbot using transformer-based models.",
+    "Conducted an analysis on bias detection in text datasets."
+  ],
+  "resume_text": "Sample Student is an undergraduate in Computer Science with coursework and project experience in machine learning, computer vision, and NLP. She is particularly interested in explainable AI and its applications in education and healthcare."
+}

@@ -1,0 +1,25 @@
+# To activate the virtual environment (choose one):
+# To create the virtual environment (if not already created):
+# python -m venv acadgpt (on windows)
+# python3 -m venv acadgpt (on macOS/Linux)
+# On Windows: acadgpt\Scripts\activate
+# On macOS/Linux: source acadgpt/bin/activate
+
+# To run this requirements file, use:
+# pip install -r requirements.txt
+
+# Requirements for the project
+openai==1.1.4
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+sentence-transformers==2.2.2
+numpy==1.26.4
+pydantic==1.10.12
+python-multipart==0.0.6
+PyMuPDF==1.22.5  # optional, only needed if you want PDF abstract extraction
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+python-docx==0.8.11
+chromadb==0.4.15
