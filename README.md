@@ -134,7 +134,7 @@ docs/USAGE.md
 
 ---
 
-## 📜 License and Credits
+## License and Credits
 
 This project is released under a **Custom Open License (Non-Commercial + Permission for Commercial Use)**.  
 It is intended for **educational and research purposes**, allowing learning, modification, and non-commercial sharing.  
